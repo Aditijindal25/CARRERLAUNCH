@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>CareerLaunch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>CareerLaunch 🚀</h1>
+    <p>Track Skills. Track Internships. Track Growth.</p>
+</header>
+
+<div class="container">
+
+    <!-- SKILLS -->
+    <section class="card">
+        <h2>Add Skill</h2>
+        <input id="skillName" placeholder="Skill (e.g. JavaScript)">
+        <input id="skillProgress" type="number" placeholder="Progress %" min="0" max="100">
+        <button onclick="addSkill()">Add Skill</button>
+
+        <div id="skills"></div>
+    </section>
+
+    <!-- INTERNSHIPS -->
+    <section class="card">
+        <h2>Add Internship</h2>
+        <input id="company" placeholder="Company Name">
+        <select id="status">
+            <option>Applied</option>
+            <option>Interview</option>
+            <option>Rejected</option>
+            <option>Selected</option>
+        </select>
+        <button onclick="addInternship()">Add Application</button>
+
+        <h3>Your Applications</h3>
+
+        <select onchange="filterInternships(this.value)">
+            <option value="All">All</option>
+            <option value="Applied">Applied</option>
+            <option value="Interview">Interview</option>
+            <option value="Rejected">Rejected</option>
+            <option value="Selected">Selected</option>
+        </select>
+
+        <div id="internships"></div>
+    </section>
+
+    <!-- INSIGHTS -->
+    <section class="card">
+        <h2>Insights</h2>
+        <p id="stats"></p>
+    </section>
+
+</div>
+
+<footer>
+    Built By AJ@2026
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
